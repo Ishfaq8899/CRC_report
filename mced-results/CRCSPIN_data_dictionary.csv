@@ -1,0 +1,43 @@
+Variable,Description
+p_id,unique ID
+fem,"female (TRUE), male (FALSE)"
+age_at_index,Age of the individual when they can first develop CRC
+a_risk,Internal measure of a person's risk of developing adenomas
+s_risk,Internal measure of a person's risk of developing SSLs
+n_adenoma,The number of adenomas a person will have over their life
+n_ssl,The number of SSLs a person will have over their life
+n_preclin,The number of lesions that will become cancerous in the absense of screening
+n_preclin_adenoma,The number of adenomas that will become cancerous in the absense of screening
+n_preclin_ssl,The number of SSLs that will become cancerous in the absense of screening
+n_crc,The number of clinically detected cancers from any lesion type in the absense of screening
+n_crc_adenoma,The number of clinically detected cancers from adenomas in the absense of screening
+n_crc_ssl,The number of clinically detected cancers from SSLs in the absense of screening
+age_death_oc,"The age when someone would die of other causes, regardless of cancer status and treatment"
+n_have_*,"The number of tests a person received over their lifetime for a given test (none, screening tests, follow-up colonoscopy, or surviellance colonoscopy)"
+n_skip_*,"The number of tests a person skipped over their lifetime for a given test (none, screening tests, follow-up colonoscopy, or surviellance colonoscopy)"
+last_screen_state,"The last test a person took before exiting the sample for any reason (-2 = surveillance, -1 = follow-up colonoscopy, > 0 screening test)"
+last_screen_age,"The age of a person's last test before exiting the sample for any reason (they could be eligible for screening beyond this age, but just never receive another test until they do leave the testing pool)"
+age_last_colonoscopy,"The age of a person's last colonoscopy (whether a colonoscopy, a follow-up, or surveillance colonoscopy)"
+last_n_detected,The number of lesions detected at the last colonoscopy
+last_largest_detected,The largest lesion detected at the last colonoscopy
+detected_cancer,Whether the person had cancer detected during a colonoscopy
+detected_cancer_state,"The colonoscopy type (-2 = surveillance, -1 = follow-up, > 0 screening colonoscopy) when cancer was detected"
+age_screendet,A person's age when they had cancer detected by screening (here screen includes surveillance and follow-up)
+ssl_screendet,Was the screen detected cancer due to an SSL
+stage_screendet,The stage of the cancer when it is screen detected
+age_clindet,A person's age when they have clinically detected cancer
+ssl_clindet,Was the clinically detected cancer due to an SSL
+stage_clindet,The stage of the cancer when it is clinically detected
+age_death_colonoscopy,A person's age when they die due to complications during a colonoscopy
+age_death_crc_screendet,A person's age when they would die due to screen detected CRC
+age_death_crc_clindet,A person's age when they would die due to clinically detected CRC (that was not clinically detected)
+age_death_crc_noscreen,A person's age when they would die due to clinically detected CRC ignoring screening results)
+age_death,A person's age when they die for any reason
+age_deathordet,A person's age when they die or have CRC detected (whichever is sooner)
+age_death_crc,A person's age when they would die due to CRC
+age_death_withcrc,A person's age when they die with (but not necessarily from) CRC
+age_det,A person's age when CRC is detected (either screen or clinically)
+stage_det,A person's stage when CRC is detected (either screen or clinically)
+age_initial_crc_end,"The age of a person at the end of their initial phase of CRC treatment (generally 1 year after detection, but gives way to terminal phase)"
+age_terminal_crc_begin,"The age of a person at the start of their terminal phase of CRC treatment (generally 1 year before death, but can be less if dead within a year of detection)"
+cause_death,"The cause of a person's death: Complication (colonoscopy), Screen Detected Cancer, Clinical Detected Cancer, Other"

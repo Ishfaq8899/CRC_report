@@ -1,0 +1,7 @@
+scenario_id,scen_lab,test,interval,start_age,stop_age
+1,no-screening,none,NA,NA,NA
+2,colonoscopy,col,10,45,75
+3,fit-annual,fit,1,45,75
+4,mced-annual,blood,1,45,75
+5,mced-biennial,blood,2,45,75
+6,mced-triennial,blood,3,45,75
